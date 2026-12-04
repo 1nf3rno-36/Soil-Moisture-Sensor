@@ -3,7 +3,7 @@ title: "Soil moisture sensor "
 github: "https://github.com/1nf3rno-36/Soil-Moisture-Sensor"
 description: "A soil moisture sensor that checks the moisture level of soil and then uses LEDs and an oled to signal this. I am building it because it helps me water my plants on time before the soil dries too much."
 created_at: "2026-11-13"
-total_time: "6h"
+total_time: "9h"
 ---
 
 # November 24, 2026: Started schematic
@@ -79,4 +79,14 @@ THE 3 PIN HEADER CONNECTS TO A CONNECTOR WHICH THEN CONNECTS TO THE SENSOR WHICH
 ![](https://fabricate.hackclub-assets.com/fdbe2de30511bd21f82b93a8583e2aea4ac29edfa2ed50d1e61b66158789639d/image-png/image.png)
 
 **Total time spent: 1h**
+
+# December 4, 2026: Finished the design (finally)
+<!-- fabricate:entry 4665 -->
+
+I finally finished everything. I started by making a goofy model on Onshape just to show how the soil moisture sensor is going to connect to the PCB and how it will go into the soil. I also added a gap in the side of the bottom part of the case so that a USB-C cable can connect into the ESP32. I then spent some time getting Gerber files and it took some time as it was my first time doing this. I added that to my BOM and then spent a lot of time finding all the other parts at cheap prices but not dodgy items. I finished that then did my README with some images as well and that's it. YAY!
+![](https://fabricate.hackclub-assets.com/7b64b5c5f0407081a868ad16beefc2379b31ec15e154f278924dff431f04cca3/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/4a718dc9b11948d908829f43fa4abf3c37392dcfc2718b2b95047c5c80677376/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/d3964065dcfa9fc95287c1155b73f64522287f76621eac3551eed6b8cc6e9f51/image-png/image.png)
+
+**Total time spent: 3h**
 
