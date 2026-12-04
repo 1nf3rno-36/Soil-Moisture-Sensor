@@ -8,7 +8,11 @@ I used Arduino IDE to code the firmware and this was just some bitmap images in 
 If you see my journals, I just can't seem to finish my PCB. Like, honestly, what was going on with me? But anyways, I made this PCB using KiCad, and it has a 0.96" OLED display, an ESP32 C3 Super Mini, a green LED, a red LED, and a 1x3 male pin header to connect to the capacitive soil moisture sensor. And I also added 3.2 mm mounting holes for a 0.2mm tolerance with M3 screws. And that's it.
 
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb)
+
+Paste this: https://github.com/1nf3rno-36/Soil-Moisture-Sensor/blob/main/PCB/Soil%20Moisture%20Sensor%20Board.kicad_pcb
+
 <img width="605" height="365" alt="image" src="https://github.com/user-attachments/assets/3a6783b2-6c5e-4f13-85da-8907b5362dd2" />
+
 <img width="221" height="432" alt="image" src="https://github.com/user-attachments/assets/650ce486-5fca-486d-9d5b-70eb86409326" />
 
 
