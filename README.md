@@ -5,4 +5,14 @@ This is a device that has a capacitive soil moisture sensor which sends an analo
 # Firmware
 I used Arduino IDE to code the firmware and this was just some bitmap images in array form with a few if statements to decide what to display and which LEDs to light up. Not too difficult, really.
 # PCB
-If you see my journals, I just can't seem to finish my PCB. Like, honestly, what was going on with me? But anyways, I made this PCB using KiCad, and it has a 0.96" OLED display, an ESP32 C3 Super Mini, a green LED, a red LED, and a 1x3 male pin header to connect to the capacitive soil moisture sensor. And I d
+If you see my journals, I just can't seem to finish my PCB. Like, honestly, what was going on with me? But anyways, I made this PCB using KiCad, and it has a 0.96" OLED display, an ESP32 C3 Super Mini, a green LED, a red LED, and a 1x3 male pin header to connect to the capacitive soil moisture sensor. And I also added 3.2 mm mounting holes for a 0.2mm tolerance with M3 screws. And that's it.
+<img width="605" height="365" alt="image" src="https://github.com/user-attachments/assets/3a6783b2-6c5e-4f13-85da-8907b5362dd2" />
+<img width="221" height="432" alt="image" src="https://github.com/user-attachments/assets/650ce486-5fca-486d-9d5b-70eb86409326" />
+
+
+# CAD
+Now this was so annoying. I am not the best at Onshape and so it took me around 2 and a half hours just to make a simple case. It has 8 mounting holes for the PCB to go into as well as for the cover of the case using M3 screws with 6mm length. It has a space in the middle for the PCB with some extrusions to make a bit of space for solder that sticks out of the PCB. The cover has gaps for the OLED and 2 LEDs to be seen and for the sensor to come out. I made a model in the assembly (it is so goofy) just to demonstrate how the sensor will fit in the soil and where the device will be. There is a gap in the side as well where the USB-C cable can connect into the ESP32. I also added a tuff message on the front of the case.
+<img width="386" height="335" alt="image" src="https://github.com/user-attachments/assets/aa328fa9-6637-4ddc-94ed-5716bb8523e8" />
+<img width="397" height="402" alt="image" src="https://github.com/user-attachments/assets/40652510-ac18-4d94-98e0-c650bc050b7c" />
+
+
