@@ -19,6 +19,8 @@ Paste this: https://github.com/1nf3rno-36/Soil-Moisture-Sensor/blob/main/PCB/Soi
 # CAD
 Now this was so annoying. I am not the best at Onshape and so it took me around 2 and a half hours just to make a simple case. It has 8 mounting holes for the PCB to go into as well as for the cover of the case using M3 screws with 6mm length. It has a space in the middle for the PCB with some extrusions to make a bit of space for solder that sticks out of the PCB. The cover has gaps for the OLED and 2 LEDs to be seen and for the sensor to come out. I made a model in the assembly (it is so goofy) just to demonstrate how the sensor will fit in the soil and where the device will be. There is a gap in the side as well where the USB-C cable can connect into the ESP32. I also added a tuff message on the front of the case.
 
+[https://cad.onshape.com/documents/551f4cc30ebe93e10ed3cdc3/w/b4aa662d2766386b4cd7ade5/e/d600faac6d8d4e906fd67a9a](url)
+
 <img width="386" height="335" alt="image" src="https://github.com/user-attachments/assets/aa328fa9-6637-4ddc-94ed-5716bb8523e8" />
 <img width="397" height="402" alt="image" src="https://github.com/user-attachments/assets/40652510-ac18-4d94-98e0-c650bc050b7c" />
 
