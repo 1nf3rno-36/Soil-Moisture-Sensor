@@ -23,4 +23,7 @@ Now this was so annoying. I am not the best at Onshape and so it took me around 
 <img width="386" height="335" alt="image" src="https://github.com/user-attachments/assets/aa328fa9-6637-4ddc-94ed-5716bb8523e8" />
 <img width="397" height="402" alt="image" src="https://github.com/user-attachments/assets/40652510-ac18-4d94-98e0-c650bc050b7c" />
 
+# AI Disclosure
+During the design process, I used AI just to decide what the best parts to use are.
+
 
