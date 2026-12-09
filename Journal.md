@@ -3,7 +3,7 @@ title: "Soil moisture sensor "
 github: "https://github.com/1nf3rno-36/Soil-Moisture-Sensor"
 description: "A soil moisture sensor that checks the moisture level of soil and then uses LEDs and an oled to signal this. I am building it because it helps me water my plants on time before the soil dries too much."
 created_at: "2026-11-13"
-total_time: "9h"
+total_time: "9h 24m"
 ---
 
 # November 24, 2026: Started schematic
@@ -89,4 +89,14 @@ I finally finished everything. I started by making a goofy model on Onshape just
 ![](https://fabricate.hackclub-assets.com/d3964065dcfa9fc95287c1155b73f64522287f76621eac3551eed6b8cc6e9f51/image-png/image.png)
 
 **Total time spent: 3h**
+
+# December 9, 2026: Updated BOM
+<!-- fabricate:entry 5647 -->
+
+I lowered the tier to Tier 5 but then realised I did not have enough money, so I then removed the 3D printing price as it was not necessary anymore and then I realised that the BOM was wrong, so I updated the screenshot and prices as well as links there too. Whew
+
+![](https://fabricate.hackclub-assets.com/60de110420263e7c639d6d6e5bb6a2476061acbbf35a5428a2a2abacda23b82c/image-png/image.png)
+
+**Total time spent: 24m**
+
 
