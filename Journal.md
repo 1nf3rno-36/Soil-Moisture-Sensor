@@ -3,7 +3,7 @@ title: "Soil moisture sensor "
 github: "https://github.com/1nf3rno-36/Soil-Moisture-Sensor"
 description: "A soil moisture sensor that checks the moisture level of soil and then uses LEDs and an oled to signal this. I am building it because it helps me water my plants on time before the soil dries too much."
 created_at: "2026-11-13"
-total_time: "9h 24m"
+total_time: "9h 36m"
 ---
 
 # November 24, 2026: Started schematic
@@ -98,5 +98,14 @@ I lowered the tier to Tier 5 but then realised I did not have enough money, so I
 ![](https://fabricate.hackclub-assets.com/60de110420263e7c639d6d6e5bb6a2476061acbbf35a5428a2a2abacda23b82c/image-png/image.png)
 
 **Total time spent: 24m**
+
+# December 10, 2026: Updated screenshots
+<!-- fabricate:entry 5761 -->
+
+I FINALLY finished as I just quickly got new screenshots for the two carts as they were unclear and cutting some things out and then I did some BOM updating (again).
+![](https://fabricate.hackclub-assets.com/14a2717e0e7bcd31bc93897de6189e10a15e566ecbeb1fd6d13ef353c250cae5/image-png/image.png)
+
+**Total time spent: 12m**
+
 
 
