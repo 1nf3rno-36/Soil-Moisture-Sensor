@@ -1,5 +1,5 @@
 Part,Type,Quantity,Unit price (GBP),Line total (GBP),Link,Vendor,Funding,Notes
-PCB,PCB,1,5.06,5.06,https://trade.jlcpcb.com/checkout/payMethod/?unionSettleId=ebd295c4b4504f6390a920446b281d1e&systemType=order_pcb&orderTypes=order_pcb&calType=PRE_CAL&spm=Jlcpcb.Partcart.1002,JLCPCB,Grant,
+PCB,PCB,1,5.05,5.05,https://trade.jlcpcb.com/checkout/payMethod/?unionSettleId=ebd295c4b4504f6390a920446b281d1e&systemType=order_pcb&orderTypes=order_pcb&calType=PRE_CAL&spm=Jlcpcb.Partcart.1002,JLCPCB,Grant,
 ESP32 C3 Super Mini,Part,1,4.26,4.26,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.detail.header.1.6f72iwdiiwdiSG,AliExpress,Grant,
 "OLED 0.96"" I2C 128X64",Part,1,0.99,0.99,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.detail.header.1.6f72iwdiiwdiSG,AliExpress,Grant,
 1x3 Pin Header Male,Part,1,0.86,0.86,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.detail.header.1.6f72iwdiiwdiSG,AliExpress,Grant,
