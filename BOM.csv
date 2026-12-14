@@ -1,5 +1,5 @@
 Part,Type,Quantity,Unit price (GBP),Line total (GBP),Link,Vendor,Funding,Notes
-PCB (Shipping included ),PCB,1,5.10,5.10,https://trade.jlcpcb.com/checkout/payMethod/?unionSettleId=fb93c4aa9be249f69979a969c97a8ff8&systemType=order_pcb&orderTypes=order_pcb&calType=PRE_CAL&spm=Jlcpcb.Partcart.1002,JLCPCB,Grant,
+PCB,PCB,1,5.10,5.10,https://trade.jlcpcb.com/checkout/payMethod/?unionSettleId=fb93c4aa9be249f69979a969c97a8ff8&systemType=order_pcb&orderTypes=order_pcb&calType=PRE_CAL&spm=Jlcpcb.Partcart.1002,JLCPCB,Grant,
 ESP32 C3 Super Mini,Part,1,0.99,0.99,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.productlist.header.1.469911cbtMPhzX,AliExpress,Grant,
 "OLED 0.96"" I2C 128X64",Part,1,2.15,2.15,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.productlist.header.1.469911cbtMPhzX,AliExpress,Grant,
 1x3 Pin Header Male,Part,1,0.87,0.87,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.productlist.header.1.469911cbtMPhzX,AliExpress,Grant,
@@ -7,5 +7,4 @@ Capacitive Soil Moisture Sensor,Part,1,1.70,1.70,https://www.aliexpress.com/p/sh
 Red LED,Part,1,,,,,Already own,
 Green LED,Part,1,,,,,Already own,
 M3 Screws,Part,1,1.69,1.69,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.productlist.header.1.469911cbtMPhzX,AliExpress,Grant,
-Shipping,Shipping,1,1.99,1.99,https://www.aliexpress.com/p/shoppingcart/index.html?spm=a2g0o.productlist.header.1.469911cbtMPhzX,,Grant,
-Total,,,,14.49,,,,
+Total,,,,12.50 (Shipping included),,,,
